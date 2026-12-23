@@ -1,7 +1,7 @@
 {
  "name": "Carnet de séances",
  "short_name": "Séances",
- "description": "Mes deux séances de muscu, chrono de repos et charges mémorisées.",
+ "description": "Mes cinq séances de kettlebell par semaine, chrono de repos et charges mémorisées.",
  "lang": "fr",
  "start_url": "./",
  "scope": "./",
